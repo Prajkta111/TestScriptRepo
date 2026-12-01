@@ -10,12 +10,12 @@
     "expectedOutcome": "Invalid login"
   },
   {
-    "username": "rformance_glitch_user",
+    "username": "rformancr",
     "password": "secret_sauce",
     "expectedOutcome": "Invalid login"
   },
   {
-    "username": "stndard_user",
+    "username": "user",
     "password": "secret_sa",
     "expectedOutcome": "Invalid login"
   }
