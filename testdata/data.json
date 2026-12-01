@@ -1,0 +1,22 @@
+[
+  {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "expectedOutcome": "successful login"
+  },
+  {
+    "username": "oblem_user",
+    "password": "secret_sauce",
+    "expectedOutcome": "Invalid login"
+  },
+  {
+    "username": "rformance_glitch_user",
+    "password": "secret_sauce",
+    "expectedOutcome": "Invalid login"
+  },
+  {
+    "username": "stndard_user",
+    "password": "secret_sa",
+    "expectedOutcome": "Invalid login"
+  }
+]
