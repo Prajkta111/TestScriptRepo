@@ -18,5 +18,11 @@
     "username": "user",
     "password": "secret_sa",
     "expectedOutcome": "Invalid login"
+  },
+
+  {
+    "username": "Prajkta",
+    "password": "secret_sauce",
+    "expectedOutcome": "Invalid login"
   }
 ]
